@@ -1,4 +1,4 @@
-Sitemap: https://neetx.github.io/sitemapindex.xml
+User-agent: *
+Allow: /
 
-User-Agent: *
-Host: neetx.github.io
+Sitemap: https://neetx.github.io/sitemap.xml
