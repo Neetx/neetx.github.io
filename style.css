@@ -86,10 +86,6 @@ h1 > span { display: block; }
   .interests { font-size: 0.78rem; letter-spacing: -0.02em; }
 }
 
-@container (max-width: 20rem) {
-  .interests span { display: block; font-size: 0; }
-}
-
 .hero-art {
   position: relative;
   min-width: 0;
